@@ -1,0 +1,71 @@
+Sobre este proyecto
+
+Se requiere un especialista en gis (qgis / datos geoespaciales) para construir un dataset nacional de caminos en chile, con foco en clasificación operacional y generación de geocercas para uso en plataforma gps.
+El objetivo no es generar cartografía perfecta, sino una primera versión funcional que permita identificar tipos de camino y utilizarlos como base para decisiones operacionales (por ejemplo, velocidades, riesgo, etc.).
+
+🎯 Alcance del proyecto
+Integración de fuentes públicas:
+OpenStreetMap (base principal)
+IDE Chile u otras fuentes públicas relevantes (para mejorar calidad)
+Construcción de red vial completa de Chile:
+Geometría base en formato líneas (LineString)
+Clasificación de cada segmento de camino:
+Mínimo las siguientes categorías:
+Autopista / alta velocidad
+Ruta pavimentada principal
+Ruta pavimentada secundaria
+Camino no pavimentado (ripio/tierra)
+Camino urbano
+
+Generación de geocercas (polígonos):
+
+Crear polígonos mediante buffer sobre las líneas
+El ancho del buffer dependerá del tipo de camino
+
+Referencia de anchos:
+
+Autopista: 25–30 m
+Ruta pavimentada: 15–20 m
+Secundario: 10–15 m
+Tierra: 5–10 m
+Atributos por segmento:
+tipo_camino
+ancho_buffer (metros)
+nivel_confianza (alto / medio / bajo)
+Reglas de clasificación:
+Deben ser simples, consistentes y documentadas
+Se espera uso de atributos OSM (highway, surface, etc.) Y cruce con otras fuentes
+
+📦 Entregables
+Archivo kml/kmz final con polígonos (geocercas) listo para usar en plataforma
+dataset base en líneas (geojson o shapefile)
+documento breve con:
+fuentes utilizadas
+reglas de clasificación aplicadas
+ideal: proyecto qgis o script reproducible
+
+⚙️ requisitos técnicos
+experiencia práctica en qgis (excluyente)
+manejo de datos osm
+experiencia trabajando con capas geoespaciales (shapefile, kml, geojson)
+deseable: experiencia con overpass api o procesamiento automatizado
+
+⚠️ consideraciones importantes
+no es necesario usar fuentes pagadas en esta etapa
+se prioriza velocidad de entrega y lógica clara por sobre perfección cartográfica
+la solución debe ser reproducible (no solo un archivo final)
+evitar sobreingeniería
+se valorará experiencia real en proyectos gis aplicados (no solo académicos)
+
+⏱️ plazo
+
+10 a 14 días
+
+🎯 criterio de éxito
+
+un dataset funcional, consistente y utilizable en producción que permita identificar correctamente el tipo de camino y operar geocercas a nivel nacional.
+Categoría Ingeniería y Arquitectura
+Subcategoría Dibujos en CAD
+¿Qué necesitas? Creación desde cero
+
+Plazo de Entrega: No definido
